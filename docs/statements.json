@@ -1,0 +1,936 @@
+[
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 43,
+    "end": 51,
+    "labels": [
+      "lem:small-part",
+      "wr:base-tv"
+    ],
+    "caption": "An independent small part",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 8,
+    "number": "Lemma 2.1",
+    "sha256": "ba56814d40ba7c54f708118b6e72d9bd84d2d24e448e8b01f6617c311e0169a8"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 287,
+    "end": 300,
+    "labels": [
+      "thm:wr-profile",
+      "wr:pointwise",
+      "wr:small-intensity"
+    ],
+    "caption": "Critical profiles with replacement",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 12,
+    "number": "Theorem 3.1",
+    "sha256": "be1b566108dc34c30deaf0955618b0ac61ef097da09f5c9f546c32ec0fe54b53"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 504,
+    "end": 517,
+    "labels": [
+      "thm:wor-exact",
+      "eq:W-optimal-exact",
+      "eq:W-gaussian-exact"
+    ],
+    "caption": "Uniform exact reconstruction",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 14,
+    "number": "Theorem 4.1",
+    "sha256": "94ebb9b24099b1345ec9770702382400ee7d6c3ca3f0f6ced7f9c2089ce01b4b"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 519,
+    "end": 535,
+    "labels": [
+      "thm:wor-sign",
+      "eq:W-lambda-posterior"
+    ],
+    "caption": "The Liouville posterior",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 15,
+    "number": "Theorem 4.2",
+    "sha256": "16308438ff774346f5f88e9d6bf8f0fbccd31ce1c9912f34d98d577d25ec4ce6"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 772,
+    "end": 779,
+    "labels": [
+      "lem:two-remainder",
+      "eq:two-rest"
+    ],
+    "caption": "Unobserved logarithmic mass",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 18,
+    "number": "Lemma 5.1",
+    "sha256": "cbd9ce6c65eaeb48d7d147d925cd54a8db92558b869fc937e869232c740df599"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 846,
+    "end": 855,
+    "labels": [
+      "thm:two-reconstruction",
+      "eq:two-decoder"
+    ],
+    "caption": "Certified reconstruction from two anchors",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 18,
+    "number": "Theorem 5.2",
+    "sha256": "1acf81e1bbd64b5e557df5033233e60b57b6d69beb65f1b7108e0ac14cc90057"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 989,
+    "end": 998,
+    "labels": [
+      "lem:asym-small-prime",
+      "asym:small-prime",
+      "asym:pointmass"
+    ],
+    "caption": "The size of the auxiliary label",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 20,
+    "number": "Lemma 6.1",
+    "sha256": "1e6af2fb4d2bbb5bcca72ffbcf882d360d09ef30632d27ab457445485fc0b4ab"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 1038,
+    "end": 1052,
+    "labels": [
+      "thm:asym-reconstruction",
+      "asym:error-t",
+      "asym:error-optimized"
+    ],
+    "caption": "Asymmetric reconstruction",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 21,
+    "number": "Theorem 6.2",
+    "sha256": "841ec7597c9e60c1288bcfe6a16ad60e744f67e61ebb5d92c19b7bbbdecc3697"
+  },
+  {
+    "env": "corollary",
+    "source": "core.tex",
+    "start": 1075,
+    "end": 1079,
+    "labels": [
+      "cor:asym-budget"
+    ],
+    "caption": "Positive unbalanced budgets",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 21,
+    "number": "Corollary 6.3",
+    "sha256": "c3904f0a308abdedaf0fcba25ac0e08b677a3ffdc2bd5a42d20591beb4e4da79"
+  },
+  {
+    "env": "proposition",
+    "source": "core.tex",
+    "start": 1108,
+    "end": 1115,
+    "labels": [
+      "prop:asym-tv",
+      "asym:tv"
+    ],
+    "caption": "Asymmetric separation",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 22,
+    "number": "Proposition 6.4",
+    "sha256": "b7b5afc69131a236bfded461be8a14256a5638937449f890139e263f1e6399dd"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 1156,
+    "end": 1169,
+    "labels": [
+      "thm:asym-information",
+      "ent:mutual",
+      "ent:marginal"
+    ],
+    "caption": "Asymmetric mutual information",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 23,
+    "number": "Theorem 7.1",
+    "sha256": "9f2f83993e1d11b9d39143160aaeaf5a4b5c7bc6603e018792b336a169f0ee2d"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 1282,
+    "end": 1303,
+    "labels": [
+      "thm:replace-profile",
+      "replace:optimal",
+      "replace:lowmass",
+      "replace:lowsuccess",
+      "replace:crt"
+    ],
+    "caption": "The reciprocal-binomial deficit",
+    "refs": [
+      "replace:optimal"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 24,
+    "number": "Theorem 8.1",
+    "sha256": "608e5a53651837bf3a0bf953ec1706e035b242d09265d3d45c21be217180838e"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 1363,
+    "end": 1382,
+    "labels": [
+      "lem:replace-simplex",
+      "replace:weighted-simplex",
+      "replace:weighted-count"
+    ],
+    "caption": "Weighted simplex sums",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 25,
+    "number": "Lemma 8.2",
+    "sha256": "2b1b9dbafe7e1e1e6fa6967e8a69603b649dc0ba29347dd828e969660f30d2fc"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 1546,
+    "end": 1569,
+    "labels": [
+      "thm:fixed-wor-v30",
+      "fwor:main",
+      "fwor:one-aux",
+      "fwor:two-two",
+      "fwor:mixed"
+    ],
+    "caption": "Fixed without-replacement and mixed profiles",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 27,
+    "number": "Theorem 9.1",
+    "sha256": "a6dd2f3e9336d4f9b48409e7385ed6b555a41d6d316b343c138717973246939f"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 1577,
+    "end": 1594,
+    "labels": [
+      "lem:fwor-simplex",
+      "fwor:nu"
+    ],
+    "caption": "Weighted counting below the origin",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 28,
+    "number": "Lemma 9.2",
+    "sha256": "09774dc0ca2ae3c96129d76c959a8b5a9c944adeed0befbab1be76cf615e12f8"
+  },
+  {
+    "env": "corollary",
+    "source": "core.tex",
+    "start": 1831,
+    "end": 1847,
+    "labels": [
+      "cor:budget-budget-criterion",
+      "eq:budget-fixed-deficit",
+      "eq:joint-budget-iff"
+    ],
+    "caption": "The obstruction at fixed positive budgets",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 31,
+    "number": "Corollary 10.1",
+    "sha256": "2e77e58dd01317d9ca058f923bfae69afc653569bc7083a658ed29e643720ced"
+  },
+  {
+    "env": "theorem",
+    "source": "core.tex",
+    "start": 1899,
+    "end": 1917,
+    "labels": [
+      "thm:labels-fixed-entropy",
+      "v31ent:marginal",
+      "v31ent:joint",
+      "v31ent:mutual"
+    ],
+    "caption": "Entropy coefficients",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 32,
+    "number": "Theorem 11.1",
+    "sha256": "65495f825f7741df739415ef6c279b633610c5e3ebb6b50c0079c268d8767ddf"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 1935,
+    "end": 1951,
+    "labels": [
+      "lem:v31ent-divisor",
+      "v31ent:universal-marginal",
+      "v31ent:universal-joint",
+      "v31ent:universal-mutual"
+    ],
+    "caption": "The entropy of a revealed divisor",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 32,
+    "number": "Lemma 11.2",
+    "sha256": "30e8d95670ffde62fb55025249d95de323a2326752a1cd63f270dd3246ab9e87"
+  },
+  {
+    "env": "lemma",
+    "source": "core.tex",
+    "start": 2052,
+    "end": 2067,
+    "labels": [
+      "lem:v31ent-weighted-simplex"
+    ],
+    "caption": "The simplex weighted by the origin scale",
+    "refs": [
+      "fwor:nu"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 33,
+    "number": "Lemma 11.3",
+    "sha256": "1024dccb74a844b5d10f7dea1fbcf7230574a908ac5318d708e48d7c67525062"
+  },
+  {
+    "env": "theorem",
+    "source": "signs.tex",
+    "start": 18,
+    "end": 51,
+    "labels": [
+      "thm:labels-confidence",
+      "labels:acceptance",
+      "labels:false-acceptance",
+      "labels:true-acceptance",
+      "labels:posterior-confidence",
+      "labels:universal-sign",
+      "labels:universal-success"
+    ],
+    "caption": "Observable confidence and universal sign prediction",
+    "refs": [
+      "labels:posterior-confidence"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 36,
+    "number": "Theorem 12.1",
+    "sha256": "ef29321401762667d2889704d877775ca6c7d1e0569a5015693aefd88a0329a4"
+  },
+  {
+    "env": "theorem",
+    "source": "signs.tex",
+    "start": 218,
+    "end": 237,
+    "labels": [
+      "thm:labels-joint-law",
+      "labels:joint-cube"
+    ],
+    "caption": "One prime from each anchor",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 38,
+    "number": "Theorem 13.1",
+    "sha256": "5c82bacb798ec28ae79d26c49f9e628c0b24ea85ed35b2c96fc8a1452c96094e"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 390,
+    "end": 410,
+    "labels": [
+      "cor:labels-full-selection",
+      "labels:half-selected",
+      "labels:separation-proved",
+      "labels:universal-three-quarters"
+    ],
+    "caption": "Confidence selection and separation",
+    "refs": [
+      "labels:acceptance",
+      "thm:labels-confidence"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 40,
+    "number": "Corollary 13.2",
+    "sha256": "9faf77ce55d25276541dc271032580df2c1317f1fffa91183cd1208bf22c0467"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 458,
+    "end": 477,
+    "labels": [
+      "prop:labels-signed-reduction",
+      "labels:separation-assumption",
+      "labels:signed-norm-decomposition",
+      "labels:signed-optimum-decomposition"
+    ],
+    "caption": "Uniform reduction of sign prediction",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 41,
+    "number": "Proposition 14.1",
+    "sha256": "8835f53d1a52de1abc1e133a2f18d19806a605ebb24ee8d29f42b0af10bb67cb"
+  },
+  {
+    "env": "theorem",
+    "source": "signs.tex",
+    "start": 572,
+    "end": 582,
+    "labels": [
+      "thm:labels-minimax",
+      "labels:minimax-advantage",
+      "labels:minimax-success"
+    ],
+    "caption": "Minimax optimality of the universal guarantee",
+    "refs": [
+      "labels:separation-assumption"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 42,
+    "number": "Theorem 14.2",
+    "sha256": "897df2d50fb0c16c9b9266cfc47225127910d16fcc3b87aeda8d936e648f6c6c"
+  },
+  {
+    "env": "lemma",
+    "source": "signs.tex",
+    "start": 662,
+    "end": 672,
+    "labels": [
+      "lem:disp-elementary-ls",
+      "disp:additive-ls-input"
+    ],
+    "caption": "Sampling at separated points",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 44,
+    "number": "Lemma 15.1",
+    "sha256": "63cf9a08d5a86388e735d580a8842d355da6012a99aa6b9bc6d9e3f939a0d414"
+  },
+  {
+    "env": "lemma",
+    "source": "signs.tex",
+    "start": 704,
+    "end": 715,
+    "labels": [
+      "lem:disp-maximal-ls",
+      "disp:maximal-ls"
+    ],
+    "caption": "Maximal large sieve for residue classes",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 44,
+    "number": "Lemma 15.2",
+    "sha256": "9b97240d703e297d825df435a307807d9fe10f09a555705023dcf505c9f8cba4"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 768,
+    "end": 774,
+    "labels": [
+      "prop:disp-interior-cancellation",
+      "disp:interior-cancellation"
+    ],
+    "caption": "Cancellation in the interior region",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 45,
+    "number": "Proposition 15.3",
+    "sha256": "56fd88f52de633cc807c24d25c2ea716ddea144621f2accdad8a0b7cf26bb1b8"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 893,
+    "end": 904,
+    "labels": [
+      "cor:disp-liouville-upper-13-16",
+      "disp:lambda-upper-eighth",
+      "disp:prediction-13-16"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 46,
+    "number": "Corollary 15.4",
+    "sha256": "cca51922bdc82cef2e361300cacd648d553f27b4e0b4613f63b9bc822b7c2963"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 937,
+    "end": 943,
+    "labels": [
+      "cor:disp-affine-sign-13-16"
+    ],
+    "caption": "",
+    "refs": [
+      "disp:lambda-upper-eighth",
+      "disp:prediction-13-16"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 47,
+    "number": "Corollary 15.5",
+    "sha256": "27d32e498c1effedc2c44b6a2b81fa02558d5e0e4b593be4282d677929c601bb"
+  },
+  {
+    "env": "lemma",
+    "source": "signs.tex",
+    "start": 1142,
+    "end": 1150,
+    "labels": [
+      "lem:disp-smooth-liouville-mean",
+      "disp:smooth-liouville-mean"
+    ],
+    "caption": "A fixed-power smoothness threshold",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 49,
+    "number": "Lemma 16.1",
+    "sha256": "0ffa92d99d5b2f3ac8240018c002022a8e41bed6f8a5a71da5c21c20aa8e9db3"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 1207,
+    "end": 1222,
+    "labels": [
+      "prop:disp-smooth-submeasure",
+      "disp:smooth-signed-zero",
+      "disp:smooth-mass"
+    ],
+    "caption": "The smooth submeasure",
+    "refs": [
+      "disp:smooth-eta"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 50,
+    "number": "Proposition 16.2",
+    "sha256": "b1c07f7c95ede254b0df8a80b05d26aa6952a405b750cc6014a636926dfb7c2c"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 1316,
+    "end": 1328,
+    "labels": [
+      "cor:disp-strict-smooth-gain",
+      "disp:strict-lambda-bound",
+      "disp:strict-prediction-bound"
+    ],
+    "caption": "A strict improvement on \\(13/16\\)",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 51,
+    "number": "Corollary 16.3",
+    "sha256": "e003d6958584b1eb80dfe58fcf5acbccc0e2b53f3393a786b7f798f9a29788f9"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 1356,
+    "end": 1372,
+    "labels": [
+      "prop:disp-residual-localization",
+      "disp:lower-half-zero",
+      "disp:exact-residual-localization",
+      "disp:localized-residual-mass",
+      "disp:localized-optimal-success"
+    ],
+    "caption": "Localization up to \\(o(1)\\)",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 51,
+    "number": "Proposition 16.4",
+    "sha256": "56717104696c13133fec0353f4d98cccbb8795195f1a4343528958fbee644496"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 1428,
+    "end": 1452,
+    "labels": [
+      "prop:disp-entropie-binaire",
+      "disp:entropy-general",
+      "disp:information-general"
+    ],
+    "caption": "Binary information bounds",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 52,
+    "number": "Proposition 16.5",
+    "sha256": "449cc1addf91fd7002b264d8c15f3f46a4c57eb742d7757aaae57fcc5b1acc1e"
+  },
+  {
+    "env": "lemma",
+    "source": "signs.tex",
+    "start": 1522,
+    "end": 1537,
+    "labels": [
+      "lem:phase-cm-smooth-zero",
+      "phase:cm-smooth-zero"
+    ],
+    "caption": "Preservation of mean zero under smooth truncation",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 53,
+    "number": "Lemma 17.1",
+    "sha256": "41eae39d1b8df03535e5ab4373ff0645f1d3fca5fdf446463b1deb6b5d251a61"
+  },
+  {
+    "env": "lemma",
+    "source": "signs.tex",
+    "start": 1572,
+    "end": 1587,
+    "labels": [
+      "lem:phase-fixed-ap-smooth",
+      "phase:smooth-fixed-ap-mass",
+      "phase:smooth-fixed-ap-lambda"
+    ],
+    "caption": "Smooth numbers in fixed residue classes",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 54,
+    "number": "Lemma 17.2",
+    "sha256": "243309a805386cbec8fb299d64cf9775c4ff4007dc0907b6edbf53b461c6ddae"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 1688,
+    "end": 1700,
+    "labels": [
+      "prop:phase-second-smooth-submeasure",
+      "phase:second-smooth-zero",
+      "phase:second-smooth-mass"
+    ],
+    "caption": "The transposed smooth submeasure",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 55,
+    "number": "Proposition 17.3",
+    "sha256": "f4176e43d00b7b925a7431252f39231bcfaa5d945a5da62882e8a7fcfd0b38fe"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 1803,
+    "end": 1817,
+    "labels": [
+      "cor:phase-both-signs-strict",
+      "phase:both-signs-strict-success"
+    ],
+    "caption": "The same smooth gain for both anchors",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 57,
+    "number": "Corollary 17.4",
+    "sha256": "f55bc34d8dde6e51f3bfbed43b1961cfc40b80cb35493d706348f2d6742e4be5"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 1892,
+    "end": 1913,
+    "labels": [
+      "prop:phase-rational-local",
+      "phase:rational-local"
+    ],
+    "caption": "Rational classes with a small denominator",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 58,
+    "number": "Proposition 18.1",
+    "sha256": "6cc2ffd37e836e0bd10dd956ed84271dcbcd70527c2ba7fc2510caae61cc1657"
+  },
+  {
+    "env": "theorem",
+    "source": "signs.tex",
+    "start": 2309,
+    "end": 2323,
+    "labels": [
+      "thm:phase-explicit-liouville",
+      "phase:explicit-success"
+    ],
+    "caption": "An explicit numerical upper bound",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 62,
+    "number": "Theorem 18.2",
+    "sha256": "ee789ec69d15c9dd81c7d1b6ee25e503152ab724077d2cde038550ee691ec436"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 2485,
+    "end": 2497,
+    "labels": [
+      "cor:phase-combined-two-anchors",
+      "phase:combined-profile",
+      "phase:combined-success"
+    ],
+    "caption": "Combined gains for both anchors",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 65,
+    "number": "Corollary 19.1",
+    "sha256": "eaac65b6d57df944d74e4b4801022e7711cc77c550f55a2e5baa3c921f252222"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 2538,
+    "end": 2553,
+    "labels": [
+      "cor:phase-combined-entropy",
+      "phase:combined-entropy",
+      "phase:combined-information"
+    ],
+    "caption": "Combined binary information bounds",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 65,
+    "number": "Corollary 19.2",
+    "sha256": "8f98820c81d123d9b386ce000adea3c16a84de940a399c2e5a76befe57f760d1"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 2579,
+    "end": 2592,
+    "labels": [
+      "prop:phase-periodic-low",
+      "phase:periodic-low"
+    ],
+    "caption": "Periodic equidistribution in the lower fibres",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 66,
+    "number": "Proposition 20.1",
+    "sha256": "32eaa2333e8993e075569f393a23fd15117a02be72794ce6224fa9705c06af74"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 2639,
+    "end": 2652,
+    "labels": [
+      "cor:phase-periodic-sign",
+      "phase:periodic-profile"
+    ],
+    "caption": "Exact profile of a periodic sign",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 66,
+    "number": "Corollary 20.2",
+    "sha256": "493b44153d0221d44e225f1cde25c22969cd06d17becf02db06998f0e17325cf"
+  },
+  {
+    "env": "theorem",
+    "source": "signs.tex",
+    "start": 2725,
+    "end": 2740,
+    "labels": [
+      "thm:labels-certificat-optimal",
+      "cert:optimal",
+      "cert:product-event"
+    ],
+    "caption": "The optimal certificate profile",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 67,
+    "number": "Theorem 21.1",
+    "sha256": "c988c118cd0e3f5dc4545dd79e6820bf82c34b0721df7c57fe6bb1c847486adf"
+  },
+  {
+    "env": "corollary",
+    "source": "signs.tex",
+    "start": 2812,
+    "end": 2823,
+    "labels": [
+      "cor:labels-tv-half",
+      "cert:tv"
+    ],
+    "caption": "Dependence of the exact prime labels",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 68,
+    "number": "Corollary 21.2",
+    "sha256": "a9b8bfa7082b3bafa0a0fb19f33c9756dde046637cc1a728a05229439b555736"
+  },
+  {
+    "env": "proposition",
+    "source": "signs.tex",
+    "start": 2916,
+    "end": 2932,
+    "labels": [
+      "prop:covariance-error-decoder",
+      "cov-error:bound"
+    ],
+    "caption": "A covariance bound from reconstruction error",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 69,
+    "number": "Proposition 22.1",
+    "sha256": "85a77b3b0b7663da05e55e384aa4f1344c1753e7237cd039f6c1efd4af27970d"
+  },
+  {
+    "env": "theorem",
+    "source": "communication.tex",
+    "start": 56,
+    "end": 76,
+    "labels": [
+      "comm:thm-reconstruction"
+    ],
+    "caption": "Optimal reconstruction with complete small-prime data",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 72,
+    "number": "Theorem 23.1",
+    "sha256": "0380296401c568e63c80f302d0bf31a3ed142a6492c7e026ac78f414c14ae94f"
+  },
+  {
+    "env": "lemma",
+    "source": "communication.tex",
+    "start": 104,
+    "end": 110,
+    "labels": [
+      "comm:factorisation"
+    ],
+    "caption": "Harmonic factorisation with a moving cutoff",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 73,
+    "number": "Lemma 23.2",
+    "sha256": "06e51b837c6e551d6ec9171030a0a4fcb2452ae5710450b71c8b9ab4441a33bc"
+  },
+  {
+    "env": "lemma",
+    "source": "communication.tex",
+    "start": 142,
+    "end": 153,
+    "labels": [
+      "comm:joint-dickman",
+      "comm:four-sizes"
+    ],
+    "caption": "Joint Dickman limit",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 73,
+    "number": "Lemma 23.3",
+    "sha256": "b7c13f3a56df844f3433a0be85481d648fa6028902127003cb6436012f921dc6"
+  },
+  {
+    "env": "proposition",
+    "source": "communication.tex",
+    "start": 297,
+    "end": 310,
+    "labels": [
+      "comm:below-crt",
+      "comm:central-zero"
+    ],
+    "caption": "Cancellation below the reconstruction threshold",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 75,
+    "number": "Proposition 24.1",
+    "sha256": "534daff92e2fb000cc9a45db6531eb34570c6241c261a911a40570afb601b6ad"
+  },
+  {
+    "env": "lemma",
+    "source": "communication.tex",
+    "start": 390,
+    "end": 477,
+    "labels": [
+      "comm:uniform-sieve",
+      "comm:sieve-count",
+      "comm:sieve-remainder",
+      "comm:sieve-harmonic",
+      "comm:sieve-rankin"
+    ],
+    "caption": "Uniform sieve transfer for exact valuation cells",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 76,
+    "number": "Lemma 24.2",
+    "sha256": "bdd2c3dc0e6d73a1f8aae8fa924a0eaa381c4e51ab7416114345e31a85b0421b"
+  },
+  {
+    "env": "corollary",
+    "source": "communication.tex",
+    "start": 827,
+    "end": 837,
+    "labels": [
+      "comm:pooled-sign"
+    ],
+    "caption": "The optimal sign with pooled inputs",
+    "refs": [
+      "comm:thm-reconstruction"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 81,
+    "number": "Corollary 24.3",
+    "sha256": "6b8cfa9a0149a8444868249fbf5ab4b229c36acd7adb13c9a98f612af07628e8"
+  },
+  {
+    "env": "theorem",
+    "source": "communication.tex",
+    "start": 857,
+    "end": 869,
+    "labels": [
+      "comm:one-message"
+    ],
+    "caption": "One-message sign prediction",
+    "refs": [
+      "comm:thm-reconstruction"
+    ],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 81,
+    "number": "Theorem 25.1",
+    "sha256": "699050533c7a8edb6ce9921f330b04b9805971b084c6c0691999a1dab352b575"
+  },
+  {
+    "env": "proposition",
+    "source": "communication.tex",
+    "start": 1214,
+    "end": 1222,
+    "labels": [
+      "comm:certified-number"
+    ],
+    "caption": "Equal thresholds",
+    "refs": [],
+    "pdf": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+    "page": 85,
+    "number": "Proposition 26.1",
+    "sha256": "50ff50c1d146848b515c3c6a5ef4d2c90bb68e5cbc7216f8f4dacba6ed55d319"
+  }
+]

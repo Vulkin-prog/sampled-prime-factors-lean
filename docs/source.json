@@ -1,0 +1,25 @@
+{
+  "id": 24443266,
+  "title": "Reconstruction and sign prediction from sampled prime factors",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24443266",
+  "conceptdoi": "10.5281/zenodo.24443265",
+  "publication_date": "2026-11-22",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Reconstruction_and_sign_prediction_from_sampled_prime_factors_sources.zip",
+      "url": "https://zenodo.org/api/records/24443266/files/Reconstruction_and_sign_prediction_from_sampled_prime_factors_sources.zip/content",
+      "size": 263223,
+      "checksum": "md5:21de9b6d00b04519d66e1346d98f89c2",
+      "sha256": "e7f602ed4c1f66d6835c60acbbade339b856a80d3939b287bb420cad62fd848e"
+    },
+    {
+      "filename": "Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf",
+      "url": "https://zenodo.org/api/records/24443266/files/Reconstruction_and_sign_prediction_from_sampled_prime_factors.pdf/content",
+      "size": 840086,
+      "checksum": "md5:27739cb70f793696671b3a27a8cdc623",
+      "sha256": "f75ddeae96104bfa75bfb6d86872d9b25ae306cd9ce01120db4e229500e93c0c"
+    }
+  ]
+}
